@@ -1,29 +1,40 @@
+:root { 
+    /* declaring color variables */
+    --page-bg:#222;
+    --main-text:#fff;
+    --accent:#2d4;
+    --accent-text:#222; 
+    --callout-bg:#444; 
+    
+    /* path to kalechips menu vectors */
+    --burgericon:url(/assets/burger.svg); 
+    --closeicon:url(/assets/close.svg); 
+}
+
 html {
-    background-color: #222;
-    color: #fff;
+    background-color: var(--page-bg);
+    color: var(--main-text);
 }
 h1,h2,h3,h4,h5,h6 {
-    color: #22dd44;
+    color: var(--accent);
 }
 
 body {
-  margin: 0 auto;
-  width: 90%;
-  max-width: 100ch;
-  padding: 1rem;
-  line-height: 1.5;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 100ch;
+    padding: 1rem;
+    line-height: 1.5;
+}
+
+a.button {
+    padding: 0.5rem 1rem;
+    color: var(--accent-text);
+    background-color: var(--accent);
+    text-decoration: none;
 }
 
 /* kalechips burger menu snippet begins here */
-:root {
-    /* declaring color variables-- prefer to do this elsewhere */
-    /* --background:#FFF; */ 
-    /* --color:#000; */
-    
-    /* path to vectors */
-    /* --burgericon:url(/assets/burger.svg); */ 
-    /* --closeicon:url(/assets/close.svg); */ 
-}
 
 /*
 #burger {
@@ -34,27 +45,28 @@ body {
 } 
 */
 
+/*
 #burger summary {
     list-style-type: none;
     cursor: pointer;
     display:flex;
     align-items:center;
-    color:var(--background);
+    color:var(--accent);
     padding:5px;
 }
 
-/*
+
 #burger summary::before, #burger[open]>summary::before {
     height:40px;
     width:40px;
-    background:var(--color);
+    background:var(--callout-bg);
 }
-*/
+
 
 #burger summary::-webkit-details-marker {
     display: none;
 }
-/* 
+
 #burger summary::before {
     content: '';
     mask-image:url(/assets/burger.svg);
@@ -70,7 +82,9 @@ body {
     mask-size:40px;
     -webkit-mask-size:40px;
 }
+*/
 
+/*
 #burger[open] {
     position:fixed;
 }
@@ -109,3 +123,4 @@ body {
     padding: 0.5rem;
 }
 /* kalechips burger menu snippet ends here */
+

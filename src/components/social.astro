@@ -1,13 +1,6 @@
 ---
 const { platform, username } = Astro.props;
 ---
-<a href={`https://www.${platform}.com/${username}`}>{platform}</a>
+<a class="button" href={`https://www.${platform}.com/${username}`}>{platform}</a>
 
-<style>
-  a {
-    padding: 0.5rem 1rem;
-    color: #222;
-    background-color: #22dd44;
-    text-decoration: none;
-  }
-</style>
+
