@@ -27,7 +27,7 @@ body {
     line-height: 1.5;
 }
 
-a.button {
+.button {
     padding: 0.5rem 1rem;
     color: var(--accent-text);
     background-color: var(--accent);
@@ -36,26 +36,25 @@ a.button {
 
 /* kalechips burger menu snippet begins here */
 
-/*
+
 #burger {
     width:100%;
-    background:var(--background);
-    position:fixed;
-    z-index:1000; 
+    background:var(--callout-bg);
+    /* position:fixed; */
+    z-index:1000; /* ensures the menu displays on top of other items */
 } 
-*/
 
-/*
+
 #burger summary {
     list-style-type: none;
-    cursor: pointer;
-    display:flex;
-    align-items:center;
+    cursor: pointer; 
+    /* display:flex; 
+    align-items:center; */
     color:var(--accent);
-    padding:5px;
+    padding:0.5rem;
 }
 
-
+/*
 #burger summary::before, #burger[open]>summary::before {
     height:40px;
     width:40px;
@@ -66,23 +65,24 @@ a.button {
 #burger summary::-webkit-details-marker {
     display: none;
 }
+*/
 
 #burger summary::before {
     content: '';
-    mask-image:url(/assets/burger.svg);
-    -webkit-mask-image:url(/assets/burger.svg);
+    mask-image:var(--burgericon);
+    -webkit-mask-image:var(--burgericon);
     mask-size:40px;
     -webkit-mask-size:40px;
 }
 
 #burger[open]>summary::before {
     content: '';
-    mask-image:url(/assets/close.svg);
-    -webkit-mask-image:url(/assets/close.svg);
+    mask-image:var(--closeicon);
+    -webkit-mask-image:var(--closeicon);
     mask-size:40px;
     -webkit-mask-size:40px;
 }
-*/
+
 
 /*
 #burger[open] {
@@ -90,7 +90,30 @@ a.button {
 }
 */
 
-.close a {
+
+
+#burger #menu {
+    /* height:calc(100vh - 50px); */
+    z-index:1000; /* ensures the menu displays on top of other items */
+    /* position:relative; */
+    /* overflow:auto; */
+    /* background:var(--callout-bg); */
+}
+
+/*
+#burger #menu ul {
+    list-style:none;
+    margin:0;
+    padding: 0;
+    text-align:center; 
+}
+#burger #menu li {
+    padding: 0.5rem;
+}
+*/ 
+
+/* accessibility-- "close menu" button at end of menu for keyboard users */
+.close {
     position:absolute;
     left:-10000px;
     top:auto;
@@ -105,22 +128,5 @@ a.button {
     height:auto;
 }
 
-#burger #menu {
-    /* height:calc(100vh - 50px); */
-    /* z-index:1000; */
-    position:relative;
-    /* overflow:auto; */
-    background:var(--background);
-}
-
-#burger #menu ul {
-    list-style:none;
-    margin:0;
-    padding: 0;
-    /* text-align:center; */
-}
-#burger #menu li {
-    padding: 0.5rem;
-}
 /* kalechips burger menu snippet ends here */
 
