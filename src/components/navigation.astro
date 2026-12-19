@@ -3,15 +3,16 @@
 
 <!-- kalechips burger menu -->
 
-<details id="burger">
-    <summary id="toggle">Menu</summary>
-    <nav id="menu">
-        <a class="button" href="/">home</a>
-        <a class="button" href="/about">about</a>
-        <a class="button" href="/blog">blog</a>
-        <a class="close" href="#toggle">close menu</a>
-    </nav>
-</details>
+<nav id="burger">
+<button popovertarget="burger-menu">Menu</button>
+<div id="burger-menu" class="menu" popover="auto"></div>
+    <ul>
+        <li><a class="button" href="/">home</a></li>
+        <li><a class="button" href="/about">about</a></li>
+        <li><a class="button" href="/blog">blog</a></li>
+        <li><a class="close" href="#toggle">close menu</a></li>
+    </ul>
+</nav>
 
 <!-- kalechips burger menu ends -->
 
