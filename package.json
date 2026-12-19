@@ -12,7 +12,10 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": ">=26.15.1"
+  },
   "dependencies": {
-    "astro": "^5.17.3"
+    "astro": "^7.5.2"
   }
 }
