@@ -5,7 +5,7 @@
     --accent:#2d4;
     --accent-text:#222; 
     --callout-bg:#444; 
-    --transparent-overlay:rgb(0,0,0,0.5);
+    --transparent-overlay:rgb(0,0,0,0.3);
     
     /* path to kalechips menu vectors */
     --burgericon:url(/assets/burger.svg); 
@@ -16,6 +16,7 @@ html {
     background-color: var(--page-bg);
     color: var(--main-text);
 }
+
 h1,h2,h3,h4,h5,h6 {
     color: var(--accent);
 }
@@ -48,12 +49,10 @@ button, .linkbutton {
 /* kalechips burger menu snippet begins here */
 
 #burger-menu:popover-open {
-    height:100vh;
-    position:fixed;
-    left:0px;
     overflow:auto;
     background:var(--callout-bg);
     border:0;
+    inset:auto;
 }
 
 #burger #menu {
@@ -72,21 +71,3 @@ ul.no-bullets {
   padding: 0; 
   margin: 0; 
 }
-
-/* DEPRECATE? - accessibility-- hidden "close menu" button at end of menu for keyboard users 
-.close {
-    position:absolute;
-    left:-10000px;
-    top:auto;
-    width:1px;
-    height:1px;
-    overflow:hidden;
-}
- 
-.close a:focus {
-    position:static;
-    width:auto;
-    height:auto;
-}
-
-/* kalechips burger menu snippet ends here */
