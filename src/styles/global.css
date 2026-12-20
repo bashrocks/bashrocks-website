@@ -27,46 +27,44 @@ body {
     line-height: 1.5;
 }
 
-button, .button {
-    padding: 0.5rem 1rem;
+button {
+  all: unset;
+}
+
+
+
+button, .linkbutton {
+    border: 0;
+    margin: 0.5rem 1rem;
     color: var(--accent-text);
     background-color: var(--accent);
     text-decoration: none;
-    border:none;
+    font: inherit;
+    line-height: inherit;
+    cursor:pointer;
 }
 
 /* kalechips burger menu snippet begins here */
 
-#burger {
-    /* width:100%; */
-    background:var(--accent);
-    color:var(--accent-text);
-    position:fixed;
-    z-index:1000;
-}
-/*
-#burger button {
-    color:var(--main-text);
-    padding:5px; 
-    width:100%;
-    display:block;
-    text-align:center;
-    cursor:pointer;
-} 
-*/
-
 #burger-menu:popover-open {
     height:100vh;
     position:fixed;
+    left:0px;
     overflow:auto;
     background:var(--callout-bg);
     border:0;
 }
 
-#burger #menu ul {
+#burger #menu {
     list-style:none;
     margin:0;
     text-align:center;
+}
+
+ul.no-bullets {
+  list-style-type: none; /* Remove bullets */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Remove margins */
 }
 
 /* DEPRECATE? - accessibility-- hidden "close menu" button at end of menu for keyboard users 
@@ -87,3 +85,8 @@ button, .button {
 
 /* kalechips burger menu snippet ends here */
 
+* {
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+}
