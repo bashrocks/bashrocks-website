@@ -5,6 +5,7 @@
     --accent:#2d4;
     --accent-text:#222; 
     --callout-bg:#444; 
+    --transparent-overlay:rgb(0,0,0,0.5);
     
     /* path to kalechips menu vectors */
     --burgericon:url(/assets/burger.svg); 
@@ -31,11 +32,10 @@ button {
   all: unset;
 }
 
-
-
 button, .linkbutton {
     border: 0;
-    margin: 0.5rem 1rem;
+    margin: 0.25rem;
+    padding: 0.25rem 0.75rem;
     color: var(--accent-text);
     background-color: var(--accent);
     text-decoration: none;
@@ -62,10 +62,15 @@ button, .linkbutton {
     text-align:center;
 }
 
-ul.no-bullets {
-  list-style-type: none; /* Remove bullets */
-  padding: 0; /* Remove padding */
-  margin: 0; /* Remove margins */
+#burger-menu::backdrop {
+    background:var(--transparent-overlay);
+}
+
+/* remove bullets, padding, and margins from lists for menus */
+ul.no-bullets { 
+  list-style-type: none; 
+  padding: 0; 
+  margin: 0; 
 }
 
 /* DEPRECATE? - accessibility-- hidden "close menu" button at end of menu for keyboard users 
