@@ -27,7 +27,7 @@ body {
     line-height: 1.5;
 }
 
-.button {
+button, .button {
     padding: 0.5rem 1rem;
     color: var(--accent-text);
     background-color: var(--accent);
@@ -36,29 +36,28 @@ body {
 
 /* kalechips burger menu snippet begins here */
 
-
 #burger {
-    width:100%;
-    background:var(--callout-bg);
+    /* width:100%; */
+    background:var(--accent);
+    color:var(--accent-text);
     position:fixed;
-    z-index:1000; /* ensures the menu displays on top of other items */
-} 
+    z-index:1000;
+}
 
 #burger button {
-    padding: 0.5rem 1rem;
-    color: var(--accent-text);
-    background-color: var(--accent);
-    text-decoration: none;
+    /* color:var(--main-text); */
+    padding:5px;
+    width:100%;
     display:block;
     text-align:center;
-    /* cursor:pointer; */
+    cursor:pointer;
 }
 
 #burger-menu:popover-open {
     height:100vh;
     position:fixed;
     overflow:auto;
-    background:var(--background);
+    background:var(--callout-bg);
     border:0;
 }
 
@@ -68,65 +67,7 @@ body {
     text-align:center;
 }
 
-/*
-#burger summary::before, #burger[open]>summary::before {
-    height:40px;
-    width:40px;
-    background:var(--callout-bg);
-}
-
-
-#burger summary::-webkit-details-marker {
-    display: none;
-}
-*/
-
-#burger summary::before {
-    content: '';
-    mask-image:var(--burgericon);
-    -webkit-mask-image:var(--burgericon);
-    mask-size:40px;
-    -webkit-mask-size:40px;
-}
-
-#burger[open]>summary::before {
-    content: '';
-    mask-image:var(--closeicon);
-    -webkit-mask-image:var(--closeicon);
-    mask-size:40px;
-    -webkit-mask-size:40px;
-}
-
-
-/*
-#burger[open] {
-    position:fixed;
-}
-*/
-
-
-
-#burger #menu {
-    /* height:calc(100vh - 50px); */
-    z-index:1000; /* ensures the menu displays on top of other items */
-    /* position:relative; */
-    /* overflow:auto; */
-    /* background:var(--callout-bg); */
-}
-
-/*
-#burger #menu ul {
-    list-style:none;
-    margin:0;
-    padding: 0;
-    text-align:center; 
-}
-#burger #menu li {
-    padding: 0.5rem;
-}
-*/ 
-
-/* accessibility-- "close menu" button at end of menu for keyboard users */
+/* DEPRECATE? - accessibility-- hidden "close menu" button at end of menu for keyboard users 
 .close {
     position:absolute;
     left:-10000px;
