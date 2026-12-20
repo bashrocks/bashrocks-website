@@ -32,6 +32,7 @@ button, .button {
     color: var(--accent-text);
     background-color: var(--accent);
     text-decoration: none;
+    border:none;
 }
 
 /* kalechips burger menu snippet begins here */
@@ -43,15 +44,16 @@ button, .button {
     position:fixed;
     z-index:1000;
 }
-
+/*
 #burger button {
-    /* color:var(--main-text); */
-    padding:5px;
+    color:var(--main-text);
+    padding:5px; 
     width:100%;
     display:block;
     text-align:center;
     cursor:pointer;
-}
+} 
+*/
 
 #burger-menu:popover-open {
     height:100vh;
