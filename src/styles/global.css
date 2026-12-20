@@ -42,6 +42,7 @@ button, .linkbutton {
     font: inherit;
     line-height: inherit;
     cursor:pointer;
+    display: inline-block;
 }
 
 /* kalechips burger menu snippet begins here */
@@ -84,9 +85,3 @@ ul.no-bullets {
 }
 
 /* kalechips burger menu snippet ends here */
-
-* {
-    line-height: 1;
-    margin: 0;
-    padding: 0;
-}
