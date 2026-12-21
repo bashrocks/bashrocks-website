@@ -1,0 +1,16 @@
+<!DOCTYPE html><meta charset="utf-8"><p>2026-12-20</p>
+<p>OKAY the Personal Website Club event is in full swing and I am Here and Not Dead. My goals for today are twofold:</p>
+<ol>
+<li>Get the kalechips burger menu WORKING. I keep ending up with something that isn’t dynamic at all.</li>
+<li>Get the blog posts (markdown!) to be styled by global CSS.</li>
+</ol>
+<p>Onward to adventure!</p>
+<hr>
+<p>Okay, burger menu. I made a new git branch to work on this. First things first I’m gonna strip out the existing HTML/CSS for the menu until it’s just a bare menu list, and then I’ll start again from the snippet. I’m not sure WHAT is wrong with my version but i know it’s not working, so I’ll start from scratch, and then I can compare the versions when I’m ready to merge and see if I can tell what was wrong.</p>
+<p>Interesting. Okay, so first things first, a div was closed too early. The popover is actually popping over, now. Let’s commit this. Next up is the CSS.</p>
+<p>I don’t know why the menu button looks like that. It’s not following the styling I’d expect at all. Where is it getting that almost-white background color? OH fancoders helped me figure it out! It’s because I’m styling the <code>.button</code> class but not the <code>button</code> object! okay. I can consolidate that. Committing.</p>
+<p>Also had a bunch of trouble with extra margins showing up because the links and the buttons were handling the <code>display</code> property differently. PC and Ms Boba recommend reading MDN articles <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/display">here</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Block_and_inline_layout">here</a> to learn about that. Apparently it’s kind of like image handling in word processors, which means it’s Weird Sometimes.</p>
+<p>Ms Boba also recommended this <a href="https://www.joshwcomeau.com/css/custom-css-reset/#the-css-reset-1">CSS Reset from Josh W Comeau,</a> since several of my issues today came from elements inheriting default attribute values from basic HTML without telling me. I might tweak it for my own use.</p>
+<p>Struggling with positioning the popover, now. It’s stuck in the middle of the screen… AHA! <a href="https://arimamary.net/">ArimaMary</a> gave me a link to their site, which is using the same snippet from Kalechips. Looking at their code, I was able to cobble together a set of attributes that get the menu positioned where I want– anchored on the left side of the screen, covering the full height of the viewport, and scrollable on screens too small to show the full menu. Perfect!</p>
+<hr>
+<p>Now let’s try and get the hamburger menu <em>icon</em> displaying correctly… Alright, good enough. I’m leaving it like this. I’ll probably want to change it up when FujoWebDev releases the glitter pen snippet, anyway… why not add some whimsy? Time to merge branches and push this shit live!</p>
