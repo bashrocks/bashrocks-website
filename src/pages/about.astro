@@ -3,8 +3,9 @@ import "../styles/global.css";
 import MainLayout from '../layouts/MainLayout.astro';
 // console.log('This displays a print in the terminal when the page loads.');
 // console.log(Navigation); will inspect the properties of an imported element
+const pageTitle = "about"
 ---
-<MainLayout>
+<MainLayout pageTitle = {pageTitle}>
   <p>This blog is coded by hand from the ground up in Astro. No templates, no prebuilt HTML or CSS. It's just me, a static site generator, a bunch of tutorials, and the troubleshooting support of some helpful friends. This site is a learning exercise as well as a general dev blog. </p>
   <p>My goals with this project are:</p>
       <ul>

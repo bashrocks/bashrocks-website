@@ -3,7 +3,8 @@ import "../styles/global.css";
 import MainLayout from '../layouts/MainLayout.astro';
 // console.log('This displays a print in the terminal when the page loads.');
 // console.log(Navigation); will inspect the properties of an imported element
+const pageTitle = "bashrocks webbed site"
 ---
-<MainLayout>
+<MainLayout pageTitle = {pageTitle}>
     <p>bash rocks! but i also want to bash my computer with rocks.</p>
 </MainLayout>

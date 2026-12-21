@@ -3,7 +3,8 @@ import "../styles/global.css";
 import MainLayout from '../layouts/MainLayout.astro';
 // console.log('This displays a print in the terminal when the page loads.');
 // console.log(Navigation); will inspect the properties of an imported element
+const pageTitle = "blog"
 ---
-<MainLayout>
+<MainLayout pageTitle = {pageTitle}>
     <p>time to make some Poasts on Tumbler Dot Commm</p>
 </MainLayout>
