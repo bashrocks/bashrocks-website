@@ -46,7 +46,14 @@ button, .linkbutton {
     display: inline-block;
 }
 
-/* kalechips burger menu snippet begins here */
+/* remove bullets, padding, and margins from lists for menus */
+ul.no-bullets { 
+  list-style-type: none; 
+  padding: 0; 
+  margin: 0; 
+}
+
+/* burger menu, originally referenced from kalechips snippet */
 
 #burger-menu:popover-open {
     overflow:auto;
@@ -65,9 +72,11 @@ button, .linkbutton {
     background:var(--transparent-overlay);
 }
 
-/* remove bullets, padding, and margins from lists for menus */
-ul.no-bullets { 
-  list-style-type: none; 
-  padding: 0; 
-  margin: 0; 
+/* burger menu icon svg mask */
+
+.burger-icon {
+    /* mask-image: var(--closeicon);
+    background-color: var(--accent); */
+    width: 1.5rem;
+    height: 1.5rem;
 }

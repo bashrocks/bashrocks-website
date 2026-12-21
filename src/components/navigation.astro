@@ -1,17 +1,23 @@
 ---
+import { Image } from "astro:assets"; 
+import Hamburger from "../assets/burger.svg";
+import XButton from "../assets/close.svg"
 ---
 
 <!-- kalechips burger menu -->
 
 <nav id="burger">
-<button popovertarget="burger-menu">Menu</button>
+<button popovertarget="burger-menu" >
+    <Image src={Hamburger} alt="Menu" class="burger-icon" />
+</button>
     <div id="burger-menu" popover="auto">
         <ul class="no-bullets">
-            <li><button popovertarget="burger-menu">menu</button></li>
+            <li><button popovertarget="burger-menu" popovertargetaction="hide">
+                <Image src={XButton} alt="Close menu" class="burger-icon" />
+            </button></li>
             <li><a class="linkbutton" href="/">home</a></li>
             <li><a class="linkbutton" href="/about">about</a></li>
             <li><a class="linkbutton" href="/blog">blog</a></li>
-            <li><button popovertarget="burger-menu" popovertargetaction="hide">close menu</button></li>
         </ul>
     </div>
 </nav>
